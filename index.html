@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Weryfikator haseł</title>
+</head>
+<body>
+    <header>
+        <h1>Przetestuj swoje hasło</h1>
+    </header>
+    <main>
+        <input type="text" id="password">
+        <section>
+            <p>Hasło powinno zawierać:</p>
+            <p>
+                <span id="quantityOfLetter">❌</span>
+                przynajmniej 8 znaków
+            </p>
+            <p>
+                <span id="smallLetter">❌</span>
+                małą litera
+            </p>
+            <p>
+                <span id="capitalLetter">❌</span>
+                wielką liter
+            </p>
+            <p>
+                <span id="digit">❌</span>
+                cyfrę
+            </p>
+            <p>
+                <span id="specialCharacter">❌</span>
+                znak specjalny
+            </p>
+            </section>
+            <p>Moc hasła: <span id="passwordsPower">brak</span></p>
+    </main>
+    <footer>
+        Autor: Andrzej Szary
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
